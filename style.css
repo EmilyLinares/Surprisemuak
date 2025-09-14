@@ -1,0 +1,81 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffa726, #ffeb3b);
+}
+
+.form-container {
+  background: #fff8e1;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h1 {
+  color: #e65100;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  text-align: left;
+  font-weight: bold;
+  color: #bf360c;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 2px solid #ff9800;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #f57c00;
+  box-shadow: 0 0 6px rgba(245, 124, 0, 0.7);
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+button {
+  background: #ff9800;
+  color: white;
+  font-size: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #e65100;
+  transform: scale(1.05);
+}
+
+
+button:hover {
+  background: #e65100;
+}

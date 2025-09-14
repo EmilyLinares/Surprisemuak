@@ -1,0 +1,62 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8bbd0, #a5d6a7); /* Rosa y verde pastel */
+  padding: 20px;
+}
+
+.card-container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+h1 {
+  color: #ad1457;
+  margin-bottom: 20px;
+}
+
+.carta {
+  text-align: left;
+  background: #fce4ec;
+  border: 2px solid #81c784;
+  border-radius: 12px;
+  padding: 20px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.carta p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.next-btn {
+  background: #81c784; /* Verde */
+  color: white;
+  font-size: 16px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.next-btn:hover {
+  background: #388e3c;
+  transform: scale(1.05);
+}

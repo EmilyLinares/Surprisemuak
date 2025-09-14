@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candado Secreto</title>
+  <link rel="stylesheet" href="candado.css">
+</head>
+<body>
+  <div class="lock-container">
+    <h1>🔒 Acceso Restringido</h1>
+    <p>Ingresa la clave para continuar</p>
+
+    <!-- Imagen o ícono del candado -->
+    <div class="candado">🔐</div>
+
+    <!-- Input para la clave -->
+    <input type="password" id="clave" placeholder="Escribe la clave...">
+
+    <!-- Botón para validar -->
+    <button onclick="verificarClave()">Desbloquear</button>
+
+    <!-- Mensaje de error -->
+    <p id="mensaje" class="error"></p>
+  </div>
+
+  <script>
+    function verificarClave() {
+      const clave = document.getElementById("clave").value;
+      const mensaje = document.getElementById("mensaje");
+
+      if (clave === "2414") { // ✅ Cambia "1234" por la clave que quieras
+        window.location.href = "invitacion.html"; // Página a la que se dirige
+      } else {
+        mensaje.textContent = "❌ Clave incorrecta, intenta de nuevo.";
+      }
+    }
+  </script>
+</body>
+</html>

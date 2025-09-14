@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000; /* Fondo negro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #00e676; /* Verde neón */
+  text-align: center;
+  padding: 20px;
+}
+
+.final-container {
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px #00e676, 0 0 25px #00e676;
+}
+
+p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.btn-instrucciones {
+  background: #00e676;
+  color: #000;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.btn-instrucciones:hover {
+  background: #00c853;
+  transform: scale(1.08);
+}
